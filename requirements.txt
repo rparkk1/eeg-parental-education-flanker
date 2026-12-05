@@ -1,0 +1,18 @@
+# Verified environment for the ds006018 Flanker theta / parental-education analysis.
+# Python: 3.9 (use 3.9 for closest reproduction).
+
+# --- Core analysis versions (verified) ---
+MNE-Python==1.7.1
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+
+# --- Additional required package found by inspecting the scripts ---
+# matplotlib is imported by the pilot script (pilot_sub016/preprocess_sub016_v2.py).
+# Not in the original four-package list but required to run the included code.
+matplotlib==3.9.4
+
+# NOTE: `process_participant_v6` imported by
+# strategy_c_verification_v6/verify_strategy_c_independent.py is a LOCAL module
+# (pipeline_v6/), not a PyPI package; it is provided in this repository and requires
+# no install.
