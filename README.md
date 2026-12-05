@@ -29,8 +29,6 @@ categories, with a pre-specified Welch ANOVA fallback and η²/ω² reported.
 - **Participants in the final analysis:** 65 eligible participants (primary set),
   64 in the sensitivity set (one participant — the conditionally-included case —
   removed).
-- The raw data are **not** included in this repository; obtain them from OpenNeuro
-  (see `DATA_AVAILABILITY.md`). The pipeline reads the BIDS tree read-only.
 
 ## Analysis workflow
 
